@@ -1,0 +1,1 @@
+print("Invoice Lens setup ready")
