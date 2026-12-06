@@ -52,4 +52,4 @@ def extract_pdf_content(
         "text": "",
         "pages_text": [],
         "images": images,
-    }
+    }# Sample edit to test GitHub commit label update
