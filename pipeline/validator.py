@@ -125,7 +125,9 @@ def apply_regex_fallbacks(
             )
             fallbacks_used.append("due_date")
 
-    if not invoice.tax_id:
+    if not invoice.tax_id or not GSTIN_PATTERN.fullmatch(
+        invoice.tax_id.strip().upper()
+    ):
         match = GSTIN_PATTERN.search(raw_text.upper())
         if match:
             updates["tax_id"] = match.group(0)

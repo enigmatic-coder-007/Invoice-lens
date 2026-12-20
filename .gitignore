@@ -225,3 +225,5 @@ __marimo__/
 sample invoice/
 
 *.db
+
+synthetic_invoices/
