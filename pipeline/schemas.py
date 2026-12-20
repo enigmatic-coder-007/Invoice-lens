@@ -1,6 +1,6 @@
 from pydantic import BaseModel, Field
 
-
+# comment
 class ExtractedInvoice(BaseModel):
     """Structured invoice fields extracted by the local LLM."""
 
