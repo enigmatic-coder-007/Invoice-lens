@@ -6,7 +6,11 @@ import requests
 
 from pipeline.schemas import ExtractedInvoice
 
-DEFAULT_OLLAMA_URL = os.getenv("OLLAMA_BASE_URL", "http://localhost:11434")
+DEFAULT_OLLAMA_URL = (
+    os.getenv("OLLAMA_HOST")
+    or os.getenv("OLLAMA_BASE_URL")
+    or "http://localhost:11434"
+)
 DEFAULT_MODEL = os.getenv("OLLAMA_MODEL", "llama3.2:3b")
 
 SYSTEM_PROMPT = (
